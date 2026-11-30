@@ -2,14 +2,14 @@
 
 Companion docs for the handoff-framework example. The code lives in the repo linked below. This folder holds the domain pack that defines the `document_brief` task, and the eval report from one full run.
 
-Code and reproduction steps: GITHUB_REPO_URL_PLACEHOLDER
+Code and reproduction steps: [handoff-framework](https://github.com/himelnagrana/handoff-framework)
 
 ## What is here
 
-| Path | What it is |
-| --- | --- |
-| `domain-pack/` | The domain configuration, the labelled test inputs, and the eval ground truth |
-| `eval-report.md` | Results of one full run of `eval_run.py`, pipeline vs single-prompt baseline |
+| Path             | What it is                                                                    |
+| ---------------- | ----------------------------------------------------------------------------- |
+| `domain-pack/`   | The domain configuration, the labelled test inputs, and the eval ground truth |
+| `eval-report.md` | Results of one full run of `eval_run.py`, pipeline vs single-prompt baseline  |
 
 ## Domain pack
 
@@ -25,17 +25,17 @@ This overwrites `domains/document_brief/`, `eval/ground_truth.json`, and the fil
 
 ### Files
 
-| File | What it controls |
-| --- | --- |
-| `domain-pack/domains/document_brief/config.json` | Model name, Ollama host, context size, retry budget, default focus, default constraints per role |
-| `domain-pack/domains/document_brief/schemas.json` | The output shape each worker must return |
-| `domain-pack/domains/document_brief/prompts/orchestrator.txt` | How the orchestrator turns the focus prompt into per-role rules |
-| `domain-pack/domains/document_brief/prompts/structure.txt` | System prompt for the structure worker |
-| `domain-pack/domains/document_brief/prompts/evidence.txt` | System prompt for the evidence worker |
-| `domain-pack/domains/document_brief/prompts/verifier.txt` | System prompt for the final summary |
-| `domain-pack/domains/document_brief/prompts/baseline.txt` | System prompt for the single-prompt baseline |
-| `domain-pack/eval/ground_truth.json` | Planted issues in the labelled test inputs, used by the eval |
-| `domain-pack/input/` | Synthetic test documents, plus one empty file for the rejection check |
+| File                                                          | What it controls                                                                                 |
+| ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| `domain-pack/domains/document_brief/config.json`              | Model name, Ollama host, context size, retry budget, default focus, default constraints per role |
+| `domain-pack/domains/document_brief/schemas.json`             | The output shape each worker must return                                                         |
+| `domain-pack/domains/document_brief/prompts/orchestrator.txt` | How the orchestrator turns the focus prompt into per-role rules                                  |
+| `domain-pack/domains/document_brief/prompts/structure.txt`    | System prompt for the structure worker                                                           |
+| `domain-pack/domains/document_brief/prompts/evidence.txt`     | System prompt for the evidence worker                                                            |
+| `domain-pack/domains/document_brief/prompts/verifier.txt`     | System prompt for the final summary                                                              |
+| `domain-pack/domains/document_brief/prompts/baseline.txt`     | System prompt for the single-prompt baseline                                                     |
+| `domain-pack/eval/ground_truth.json`                          | Planted issues in the labelled test inputs, used by the eval                                     |
+| `domain-pack/input/`                                          | Synthetic test documents, plus one empty file for the rejection check                            |
 
 ### Planted issues
 
