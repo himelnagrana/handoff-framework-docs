@@ -2,7 +2,7 @@
 
 Summary of one full run of `eval_run.py`. Traces and raw outputs are not included here. They can be regenerated with the repo.
 
-Code and reproduction steps: GITHUB_REPO_URL_PLACEHOLDER
+Code and reproduction steps: [handoff-framework](https://github.com/himelnagrana/handoff-framework)
 Domain pack: [domain-pack](domain-pack/) in this folder, and the [README](README.md) explains how to use it.
 
 ## Setup
@@ -33,7 +33,7 @@ Pipeline status: verified on all three documents, with zero retries. The verifie
 
 ## Caveats
 
-- Token counts were identical across two full runs at temperature 0. Latencies moved by a few seconds between runs.
+- Token counts were identical across two full runs at temperature 0. Latencies moved by up to about six seconds between runs.
 - The planted-issue score is a keyword match against the findings text, including the paragraph field. A claim-level scorer would give different numbers.
 - Three documents is a small set. These are not real-world results.
 - Results are specific to this model and this setup. They should not be read as a general verdict on multi-agent systems.
